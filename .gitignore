@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/raw/
+data/processed/
+data/exports/
+*.joblib
+*.parquet
+*.log
+.DS_Store
+.pytest_cache/
+.coverage
+spark-warehouse/
+metastore_db/
+derby.log
