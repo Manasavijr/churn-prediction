@@ -320,11 +320,3 @@ gcloud run deploy churn-prediction \
 ```
 
 ---
-
-## Resume Talking Points
-
-- Built end-to-end churn prediction system processing 1M+ customer records with PySpark distributed feature engineering, engineering 30+ behavioral and revenue features using window functions and aggregations
-- Trained XGBoost model achieving 87%+ AUC-ROC using SMOTE class balancing, 5-fold cross-validation, and early stopping; deployed as FastAPI REST API with single and batch prediction endpoints
-- Applied K-Means customer segmentation (5 clusters) to identify high-risk cohorts, generating actionable retention recommendations per segment for business stakeholders
-- Computed SHAP feature importance to explain individual predictions; monthly_charges, tenure, and contract_type identified as top churn drivers
-- Containerized with Docker and deployed to GCP Cloud Run; CI/CD via GitHub Actions with automated test suite on every push
